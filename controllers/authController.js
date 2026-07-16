@@ -47,7 +47,7 @@ exports.register = async (req, res) => {
     });
   }
 };
-
+// JWT login functionality
 // Login
 exports.login = async (req, res) => {
   try {
