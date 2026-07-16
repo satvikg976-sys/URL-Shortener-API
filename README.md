@@ -863,3 +863,4 @@ Authorization determines what an authenticated user is allowed to access or perf
 10. What is a REST API?
 
 A REST API (Representational State Transfer API) is a web service that allows communication between clients and servers using standard HTTP methods such as GET, POST, PUT, and DELETE. It is widely used for building web applications.
+Project documentation updated.
