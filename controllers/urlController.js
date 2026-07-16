@@ -2,7 +2,7 @@ const Url = require("../models/url");
 const { nanoid } = require("nanoid");
 const QRCode = require("qrcode");
 const validator = require("validator");
-
+// Create short URL
 exports.shortenURL = async (req, res) => {
   try {
 
