@@ -1,3 +1,4 @@
+# Docker configuration for URL Shortener API
 FROM node:20
 
 WORKDIR /app
