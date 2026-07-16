@@ -58,6 +58,7 @@ exports.shortenURL = async (req, res) => {
     });
   }
 };
+// Redirect to original URL and update visit count
 exports.redirectURL = async (req, res) => {
   try {
     const shortCode = req.params.shortCode.trim();
