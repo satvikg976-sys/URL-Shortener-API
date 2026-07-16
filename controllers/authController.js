@@ -4,6 +4,7 @@ const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 
 // Register
+// User registration functionality
 exports.register = async (req, res) => {
   try {
     const { name, email, password } = req.body;
