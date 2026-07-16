@@ -117,6 +117,7 @@ exports.getAnalytics = async (req, res) => {
     });
   }
 };
+// Generate QR code for shortened URL
 exports.generateQRCode = async (req, res) => {
   try {
     const { shortCode } = req.params;
