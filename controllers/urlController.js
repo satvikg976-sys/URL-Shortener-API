@@ -3,6 +3,7 @@ const { nanoid } = require("nanoid");
 const QRCode = require("qrcode");
 const validator = require("validator");
 // Create short URL
+// Create a new short URL
 exports.shortenURL = async (req, res) => {
   try {
 
