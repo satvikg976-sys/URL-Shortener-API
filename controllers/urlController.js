@@ -91,6 +91,7 @@ exports.redirectURL = async (req, res) => {
     });
   }
 };
+// Get URL analytics
 exports.getAnalytics = async (req, res) => {
   try {
     const { shortCode } = req.params;
