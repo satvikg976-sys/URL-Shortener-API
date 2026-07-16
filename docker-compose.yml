@@ -1,0 +1,29 @@
+version: "3.9"
+
+services:
+
+  backend:
+
+    build: .
+
+    ports:
+
+      - "5000:5000"
+
+    environment:
+
+      - MONGO_URI=mongodb://mongo:27017/urlshortener
+
+      - JWT_SECRET=yourSecret
+
+    depends_on:
+
+      - mongo
+
+  mongo:
+
+    image: mongo
+
+    ports:
+
+      - "27017:27017"
