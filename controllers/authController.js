@@ -50,6 +50,7 @@ exports.register = async (req, res) => {
 };
 // JWT login functionality
 // Login
+// User login with JWT authentication
 exports.login = async (req, res) => {
   try {
     const { email, password } = req.body;
